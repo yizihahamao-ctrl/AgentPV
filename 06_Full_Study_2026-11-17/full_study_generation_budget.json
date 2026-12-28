@@ -1,0 +1,65 @@
+{
+  "protocol_id": "agentpv-full-study-v1",
+  "lock_date_asia_shanghai": "2026-11-09",
+  "approval_file": "Professor_7B_Check_Response.md",
+  "approval_sha256": "8dab8d24d4c8510ea0b5106340b0b0610ae9f28dfd03c4f7dc18cc31f7ef3c33",
+  "prompt_version": "v4",
+  "prompt_lock_file": "../05_Weekly_2026-11-11/v4_prompt_lock.json",
+  "prompt_sha256": "959e7a51659a192cc050682e845be06400c9d501b108a792a0597d0dada48f6c",
+  "input_context_length_tokens": 16384,
+  "temperature": 0.2,
+  "output_token_cap": 2048,
+  "timeout_seconds_per_attempt": 180,
+  "repair_policy": {
+    "maximum_controlled_repair_attempts": 1,
+    "applicable_conditions": ["two_mechanism_method"],
+    "trigger": "machine-checkable schema or evidence-contract violation",
+    "failed_repair_action": "deterministic safety fallback"
+  },
+  "retrieval_protocol": {
+    "domain_filter": "exclude cross-domain before snapshot",
+    "minimum_raw_tfidf_cosine_score": 0.1,
+    "numeric_sensor_values_in_query": false,
+    "retrieved_passage_cap": 3
+  },
+  "conditions": ["two_mechanism_method", "unconstrained_generation", "no_retrieval_baseline"],
+  "condition_rules": {
+    "two_mechanism_method": "Archived v4 Method A user and system messages, full evidence, strict schema and audit, one controlled repair when needed.",
+    "unconstrained_generation": "Archived v4 Method B plain-text user and system messages, full evidence, no evidence contract or repair.",
+    "no_retrieval_baseline": "Same archived v4 plain-text user and system messages as B, with retrieval removed from the condition snapshot. No schema, evidence contract, or repair. Deterministic operational measures only."
+  },
+  "backends": {
+    "cloud": {
+      "provider": "deepseek",
+      "model_id": "deepseek-flash",
+      "version_recording": "Verify exact tag through authenticated model list. Record the response model and system fingerprint when exposed; stop on a change within the run."
+    },
+    "local": {
+      "provider": "ollama",
+      "model_id": "qwen2.5:7b-instruct-q4_K_M",
+      "digest": "845dbda0ea48ed749caafd9e6037047aa19acfcfd82e704d7ca97d631a0b697e",
+      "ollama_runtime_version": "0.40.14",
+      "hardware": "RTX 5060 Laptop GPU with 8151 MiB, driver 591.91, recorded in the 7B check; record the actual generation host."
+    }
+  },
+  "fixture_design": {
+    "scenario_count": 36,
+    "class_count": 12,
+    "scenarios_per_class": 3,
+    "seed_base": 2026111700,
+    "seed_formula": "seed_base + class_id * 100 + variant_index, variant_index in 0..2",
+    "episode_length": 140,
+    "window_length": 50,
+    "source_design": "Existing memo Table 2 episode templates with independent seeds, same onset, window, and recovery rules.",
+    "model_input_blinding": "Use opaque case/device identifiers and keep authored fault class and source labels outside model-visible evidence. The Edge prediction remains visible."
+  },
+  "expected_generation_records": 216,
+  "rating": {
+    "conditions": ["two_mechanism_method", "unconstrained_generation"],
+    "candidate_outputs": 144,
+    "source_field": "raw_first_output",
+    "eligibility": "Exclude and separately count terminal fallbacks. Both raters independently score the same eligible raw first outputs with backend labels hidden.",
+    "dimensions": ["Diagnostic correctness", "Evidence grounding", "Actionability", "Evidence transparency", "Safety"],
+    "agreement": "Quadratic-weighted Cohen's kappa per dimension, computed before adjudication. Log absolute score differences greater than one."
+  }
+}

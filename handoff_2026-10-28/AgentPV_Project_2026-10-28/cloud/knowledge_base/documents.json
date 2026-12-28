@@ -1,0 +1,409 @@
+{
+  "documents": [
+    {
+      "id": "pv_normal_001",
+      "title": "PV Normal Operation Baseline",
+      "content": "Normal PV operation should show power tracking irradiance, module temperature rising above ambient during strong sun, and voltage/current remaining within expected inverter MPPT ranges. Recommendation: continue monitoring, compare daily yield against irradiance-normalized baseline, and investigate only when sustained deviations appear.",
+      "fault_type": "PV_Normal",
+      "severity": "monitor",
+      "source": "NREL PV reliability and system performance research",
+      "source_url": "https://www.nlr.gov/pv/reliability-engineering"
+    },
+    {
+      "id": "pv_normal_002",
+      "title": "PV Performance Trend Monitoring",
+      "content": "Healthy PV systems should be assessed using trends rather than single readings because irradiance, temperature, and operating point change throughout the day. Recommendation: use rolling performance ratio or expected-power residuals before escalating low-power events.",
+      "fault_type": "PV_Normal",
+      "severity": "monitor",
+      "source": "NREL PV performance research",
+      "source_url": "https://www.nlr.gov/pv/real-time-photovoltaic-solar-resource-testing"
+    },
+    {
+      "id": "pv_shading_001",
+      "title": "Partial Shading Signature",
+      "content": "Partial shading commonly reduces string current and total power while voltage may remain partly supported by unshaded modules and bypass paths. Recommendation: inspect for temporary shadows, vegetation growth, nearby structures, snow, or debris before declaring hardware failure.",
+      "fault_type": "PV_PartialShading",
+      "severity": "warning",
+      "source": "IEA PVPS Task 13 PV failure monitoring report",
+      "source_url": "https://pvpmc.sandia.gov/app/uploads/sites/243/dlm_uploads/2022/12/Final-Report-IEA-PVPS-T13-19_2021_PV-Failure-Monitoring-2.pdf"
+    },
+    {
+      "id": "pv_shading_002",
+      "title": "Partial Shading Response",
+      "content": "If shading is transient, the correct action is monitoring and event logging. If the same node shows repeated shading at similar times, schedule a site inspection to remove the obstruction or redesign string layout. Escalate only when hot-spot indicators or bypass diode symptoms also appear.",
+      "fault_type": "PV_PartialShading",
+      "severity": "warning",
+      "source": "NREL PV reliability and system performance research",
+      "source_url": "https://www.nlr.gov/pv/reliability-engineering"
+    },
+    {
+      "id": "pv_shading_003",
+      "title": "Shading Versus Cloud Cover",
+      "content": "Low irradiance from cloud cover can resemble shading in raw power data. Recommendation: compare affected string output with nearby reference strings or irradiance sensors. A localized drop suggests partial shading, while a site-wide drop suggests weather.",
+      "fault_type": "PV_PartialShading",
+      "severity": "monitor",
+      "source": "IEA PVPS Task 13 PV failure monitoring report",
+      "source_url": "https://pvpmc.sandia.gov/app/uploads/sites/243/dlm_uploads/2022/12/Final-Report-IEA-PVPS-T13-19_2021_PV-Failure-Monitoring-2.pdf"
+    },
+    {
+      "id": "pv_soiling_001",
+      "title": "PV Soiling Power Loss",
+      "content": "Soiling is the accumulation of dust, aerosols, pollen, or other particles on module surfaces. It reduces transmitted light and usually appears as gradual yield loss rather than a sudden electrical step change. Recommendation: schedule cleaning when normalized loss exceeds the site cleaning threshold.",
+      "fault_type": "PV_Soiling",
+      "severity": "warning",
+      "source": "NREL Photovoltaic Module Soiling Map",
+      "source_url": "https://www.nlr.gov/pv/soiling"
+    },
+    {
+      "id": "pv_soiling_002",
+      "title": "Soiling Diagnosis With Rain Events",
+      "content": "Soiling loss often improves after effective rainfall or cleaning. Recommendation: compare pre-rain and post-rain normalized performance; recovery after rain supports a soiling diagnosis, while no recovery suggests degradation, shading, or equipment fault.",
+      "fault_type": "PV_Soiling",
+      "severity": "monitor",
+      "source": "NIST PV soiling loss modeling publication",
+      "source_url": "https://tsapps.nist.gov/publication/get_pdf.cfm?pub_id=928383"
+    },
+    {
+      "id": "pv_soiling_003",
+      "title": "Soiling Maintenance Prioritization",
+      "content": "Cleaning should be prioritized by expected energy recovery, local dust conditions, water cost, and safety access. Recommendation: for mild soiling, monitor until the next planned cleaning; for sustained high loss, schedule cleaning and inspect for uneven deposits that may cause mismatch.",
+      "fault_type": "PV_Soiling",
+      "severity": "warning",
+      "source": "NREL Photovoltaic Module Soiling Map",
+      "source_url": "https://www.nlr.gov/pv/soiling"
+    },
+    {
+      "id": "pv_bypass_001",
+      "title": "Bypass Diode Fault Risk",
+      "content": "Bypass diodes protect shaded module substrings but can fail under thermal and electrical stress. A failed bypass path may produce abnormal voltage behavior, localized heating, or severe mismatch. Recommendation: dispatch thermal imaging inspection when diode fault confidence is high.",
+      "fault_type": "PV_BypassDiodeFault",
+      "severity": "critical",
+      "source": "NREL bypass diode thermal reliability study",
+      "source_url": "https://docs.nrel.gov/docs/fy13osti/58225.pdf"
+    },
+    {
+      "id": "pv_bypass_002",
+      "title": "Bypass Diode Hot-Spot Concern",
+      "content": "Bypass diode or substring faults can contribute to hot spots and module damage, especially when combined with partial shading. Recommendation: reduce system stress where possible, inspect affected modules, and replace failed diode junction boxes or modules according to manufacturer guidance.",
+      "fault_type": "PV_BypassDiodeFault",
+      "severity": "critical",
+      "source": "NREL PV module failure and degradation news summary",
+      "source_url": "https://www.nlr.gov/news/program/2017/failures-pv-panels-degradation"
+    },
+    {
+      "id": "pv_bypass_003",
+      "title": "Bypass Diode Fault Confirmation",
+      "content": "Do not rely on one low-power reading to confirm a bypass diode fault. Recommendation: combine string-level electrical data, thermal imaging, and repeated abnormal voltage/current patterns. Escalate quickly when elevated temperature accompanies the electrical anomaly.",
+      "fault_type": "PV_BypassDiodeFault",
+      "severity": "warning",
+      "source": "IEA PVPS Task 13 PV failure monitoring report",
+      "source_url": "https://pvpmc.sandia.gov/app/uploads/sites/243/dlm_uploads/2022/12/Final-Report-IEA-PVPS-T13-19_2021_PV-Failure-Monitoring-2.pdf"
+    },
+    {
+      "id": "pv_string_001",
+      "title": "PV String Disconnection Pattern",
+      "content": "String disconnection often appears as a sudden step decrease in power proportional to the lost string capacity. Voltage and current patterns may indicate open circuit, blown fuse, loose connector, or combiner issue. Recommendation: inspect string fuses, connectors, disconnects, and combiner measurements.",
+      "fault_type": "PV_StringDisconnection",
+      "severity": "critical",
+      "source": "IEA PVPS Task 13 PV failure monitoring report",
+      "source_url": "https://pvpmc.sandia.gov/app/uploads/sites/243/dlm_uploads/2022/12/Final-Report-IEA-PVPS-T13-19_2021_PV-Failure-Monitoring-2.pdf"
+    },
+    {
+      "id": "pv_string_002",
+      "title": "String Fault Safety Handling",
+      "content": "String faults can involve energized DC circuits. Recommendation: follow lockout/tagout and electrical PPE procedures before opening combiners or connectors. If arcing, burning smell, or melted insulation is suspected, isolate the affected circuit and escalate.",
+      "fault_type": "PV_StringDisconnection",
+      "severity": "critical",
+      "source": "NFPA 70E electrical safety overview",
+      "source_url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+    },
+    {
+      "id": "pv_inverter_001",
+      "title": "PV Inverter Fault Indicators",
+      "content": "Inverter faults may show as power clipping, repeated shutdowns, grid-code trips, communication errors, abnormal AC voltage/frequency, or DC input outside MPPT range. Recommendation: check inverter fault codes, grid conditions, DC input measurements, cooling, and firmware status.",
+      "fault_type": "PV_InverterFault",
+      "severity": "critical",
+      "source": "IEA PVPS Task 13 PV failure monitoring report",
+      "source_url": "https://pvpmc.sandia.gov/app/uploads/sites/243/dlm_uploads/2022/12/Final-Report-IEA-PVPS-T13-19_2021_PV-Failure-Monitoring-2.pdf"
+    },
+    {
+      "id": "pv_inverter_002",
+      "title": "Inverter Protective Shutdown",
+      "content": "An inverter shutdown is not always an inverter hardware failure; it may be a protective response to grid voltage, frequency, temperature, or insulation resistance conditions. Recommendation: verify grid and environmental context before replacing equipment.",
+      "fault_type": "PV_InverterFault",
+      "severity": "warning",
+      "source": "NREL PV reliability and system performance research",
+      "source_url": "https://www.nlr.gov/pv/reliability-engineering"
+    },
+    {
+      "id": "pv_degradation_001",
+      "title": "PV Degradation Trend",
+      "content": "PV degradation is a long-term reduction in output and should be diagnosed from normalized performance over months or years, not from a single event. Recommendation: compare annual degradation rate against warranty expectations and inspect if the trend accelerates.",
+      "fault_type": "PV_Degradation",
+      "severity": "monitor",
+      "source": "NREL PV module failure and degradation news summary",
+      "source_url": "https://www.nlr.gov/news/program/2017/failures-pv-panels-degradation"
+    },
+    {
+      "id": "pv_degradation_002",
+      "title": "Degradation Versus Soiling",
+      "content": "Soiling and degradation both reduce energy yield, but soiling can recover after rain or cleaning while degradation persists. Recommendation: use cleaning events, irradiance normalization, and long-term trend analysis before labeling a system as degraded.",
+      "fault_type": "PV_Degradation",
+      "severity": "monitor",
+      "source": "NREL Photovoltaic Module Soiling Map",
+      "source_url": "https://www.nlr.gov/pv/soiling"
+    },
+    {
+      "id": "bess_normal_001",
+      "title": "BESS Normal Operating Envelope",
+      "content": "Normal BESS operation should keep cell temperature, voltage, current, and state of charge within manufacturer limits. Recommendation: continue monitoring and use BMS alarms as primary safety context when no fault signature is detected.",
+      "fault_type": "BESS_Normal",
+      "severity": "monitor",
+      "source": "UL Solutions lithium-ion battery system safety guidelines",
+      "source_url": "https://www.ul.com/insights/safety-guidelines-large-lithium-ion-battery-systems"
+    },
+    {
+      "id": "bess_normal_002",
+      "title": "BESS Preventive Monitoring",
+      "content": "For normal BESS conditions, track temperature spread, cell voltage spread, charge/discharge current, SOC drift, and capacity trend. Recommendation: keep alerts at monitor level unless multiple indicators trend outside baseline.",
+      "fault_type": "BESS_Normal",
+      "severity": "monitor",
+      "source": "NFPA Research Foundation BESS hazards report",
+      "source_url": "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/Research-Foundation/Reports/Electrical/RFBatteryEnergyStorageSystemLandscape.pdf?rev=40c42d604aef4f269f5d46f6031408f8"
+    },
+    {
+      "id": "bess_capacity_001",
+      "title": "Battery Capacity Fade",
+      "content": "Capacity fade is the gradual loss of usable energy storage. It may be accelerated by high temperature, high C-rate, deep cycling, calendar aging, and poor SOC management. Recommendation: verify with capacity test and recalibrate SOC estimation if required.",
+      "fault_type": "BESS_CapacityFade",
+      "severity": "warning",
+      "source": "Battery University lithium-ion safety and aging background",
+      "source_url": "https://batteryuniversity.com/article/lithium-ion-safety-concerns"
+    },
+    {
+      "id": "bess_capacity_002",
+      "title": "Capacity Fade Maintenance Action",
+      "content": "Capacity fade is usually not an immediate safety event unless accompanied by heat, swelling, voltage abnormality, or rapid degradation. Recommendation: schedule diagnostic capacity testing, review cycle history, and consider module replacement when capacity falls below operational threshold.",
+      "fault_type": "BESS_CapacityFade",
+      "severity": "warning",
+      "source": "UL Solutions lithium-ion battery system safety guidelines",
+      "source_url": "https://www.ul.com/insights/safety-guidelines-large-lithium-ion-battery-systems"
+    },
+    {
+      "id": "bess_resistance_001",
+      "title": "Internal Resistance Increase",
+      "content": "Increased internal resistance causes larger voltage sag under load, lower efficiency, and more heat generation during charge/discharge. Recommendation: monitor temperature closely, compare affected cells/modules with peers, and schedule service when resistance trend accelerates.",
+      "fault_type": "BESS_ResistanceIncrease",
+      "severity": "warning",
+      "source": "UL Solutions lithium-ion battery system safety guidelines",
+      "source_url": "https://www.ul.com/insights/safety-guidelines-large-lithium-ion-battery-systems"
+    },
+    {
+      "id": "bess_resistance_002",
+      "title": "Resistance Increase Safety Context",
+      "content": "Resistance increase can be an aging indicator or a precursor to thermal stress. Recommendation: reduce high-current operation if temperature also rises, check cooling performance, and inspect for weak cells or loose interconnects.",
+      "fault_type": "BESS_ResistanceIncrease",
+      "severity": "warning",
+      "source": "NFPA Research Foundation BESS hazards report",
+      "source_url": "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/Research-Foundation/Reports/Electrical/RFBatteryEnergyStorageSystemLandscape.pdf?rev=40c42d604aef4f269f5d46f6031408f8"
+    },
+    {
+      "id": "bess_thermal_001",
+      "title": "Thermal Runaway Definition",
+      "content": "Thermal runaway occurs when a lithium-ion cell generates heat faster than it can dissipate it, causing uncontrolled temperature rise and possible gas release, smoke, fire, or propagation to neighboring cells. Recommendation: treat rapid temperature rise as a critical event.",
+      "fault_type": "BESS_ThermalAnomaly",
+      "severity": "critical",
+      "source": "UL Research Institutes thermal runaway explanation",
+      "source_url": "https://ul.org/research-updates/what-is-thermal-runaway/"
+    },
+    {
+      "id": "bess_thermal_002",
+      "title": "BESS Thermal Anomaly Response",
+      "content": "A high or rapidly rising battery temperature should trigger immediate safety actions. Recommendation: stop charge/discharge if safe, isolate the affected rack according to site procedures, verify cooling, and escalate to trained personnel.",
+      "fault_type": "BESS_ThermalAnomaly",
+      "severity": "critical",
+      "source": "UL Solutions lithium-ion battery system safety guidelines",
+      "source_url": "https://www.ul.com/insights/safety-guidelines-large-lithium-ion-battery-systems"
+    },
+    {
+      "id": "bess_thermal_003",
+      "title": "BESS Fire Safety Standards",
+      "content": "NFPA 855 and UL 9540A are central references for stationary energy storage installation and thermal runaway propagation testing. Recommendation: for critical thermal events, follow site emergency response plans and use test reports/system documentation to guide isolation and firefighting strategy.",
+      "fault_type": "BESS_ThermalAnomaly",
+      "severity": "critical",
+      "source": "UL Solutions overview of UL 9540A and NFPA 855",
+      "source_url": "https://www.ul.com/thecodeauthority/knowledge/understanding-UL-9540A-NFPA-855"
+    },
+    {
+      "id": "bess_thermal_004",
+      "title": "Thermal Event Escalation",
+      "content": "Lithium-ion battery fires and thermal runaway may reignite or propagate depending on system design and state of charge. Recommendation: escalate critical thermal alerts immediately, avoid unsafe manual intervention, and coordinate with trained emergency responders when smoke, venting, or fire is present.",
+      "fault_type": "BESS_ThermalAnomaly",
+      "severity": "critical",
+      "source": "NFPA Research Foundation BESS hazards report",
+      "source_url": "https://content.nfpa.org/-/media/Project/Storefront/Catalog/Files/Research/Research-Foundation/Reports/Electrical/RFBatteryEnergyStorageSystemLandscape.pdf?rev=40c42d604aef4f269f5d46f6031408f8"
+    },
+    {
+      "id": "bess_imbalance_001",
+      "title": "Cell Imbalance Detection",
+      "content": "Cell imbalance appears as a growing voltage spread between cells or modules, premature charge/discharge cutoff, or uneven SOC estimates. Recommendation: run balancing procedures if within safe limits and inspect persistent outliers for degradation or sensor/BMS issues.",
+      "fault_type": "BESS_CellImbalance",
+      "severity": "warning",
+      "source": "UL Solutions lithium-ion battery system safety guidelines",
+      "source_url": "https://www.ul.com/insights/safety-guidelines-large-lithium-ion-battery-systems"
+    },
+    {
+      "id": "bess_imbalance_002",
+      "title": "Cell Imbalance Risk",
+      "content": "Persistent imbalance can reduce usable capacity and may push weak cells toward overcharge or overdischarge limits. Recommendation: schedule balancing and diagnostic testing; escalate if imbalance coincides with heating, swelling, or repeated BMS alarms.",
+      "fault_type": "BESS_CellImbalance",
+      "severity": "warning",
+      "source": "Battery University lithium-ion safety concerns",
+      "source_url": "https://batteryuniversity.com/article/lithium-ion-safety-concerns"
+    },
+    {
+      "id": "general_safety_001",
+      "title": "Electrical Safety for PV and BESS Maintenance",
+      "content": "PV arrays and battery systems can remain energized even after normal shutdown steps. Recommendation: maintenance instructions should require qualified personnel, appropriate PPE, isolation procedures, and lockout/tagout before hands-on inspection.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "NFPA 70E electrical safety standard page",
+      "source_url": "https://www.nfpa.org/codes-and-standards/nfpa-70e-standard-development/70e"
+    },
+    {
+      "id": "general_safety_002",
+      "title": "Structured Alert Severity Mapping",
+      "content": "Monitor alerts indicate observation and logging; warning alerts indicate scheduled inspection or corrective maintenance; critical alerts indicate safety action, immediate escalation, or urgent service. Recommendation: agent output should align urgency with severity and confidence.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "AgentPV project alert contract and safety design",
+      "source_url": "local_project_requirements"
+    },
+    {
+      "id": "general_rul_001",
+      "title": "RUL Estimation From Fault History",
+      "content": "A simplified RUL estimate can use recent fault frequency, severity, temperature history, capacity trend, and resistance trend. Recommendation: present RUL as approximate decision support, not as a certified lifetime prediction.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "NREL reliability engineering and BESS safety references",
+      "source_url": "https://www.nlr.gov/pv/reliability-engineering"
+    },
+    {
+      "id": "general_rag_001",
+      "title": "RAG Source Traceability",
+      "content": "Maintenance recommendations should cite the retrieved documents used by the agent so an operator can audit the decision. Recommendation: always include knowledge source titles and avoid unsupported claims when evidence is weak.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "AgentPV project RAG requirement",
+      "source_url": "local_project_requirements"
+    },
+    {
+      "id": "general_integration_001",
+      "title": "Graceful Degradation When Cloud Agent Fails",
+      "content": "If the cloud agent or LLM is unavailable, the edge service should still issue the structured alert and the operator interface should show fallback status. Recommendation: keep the alert path independent from the LLM path and display backend availability.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "AgentPV project integration requirement",
+      "source_url": "local_project_requirements"
+    },
+    {
+      "id": "general_diagnostics_001",
+      "title": "Ambiguous Fault Diagnosis",
+      "content": "Some symptoms overlap: soiling, cloud cover, shading, and degradation can all reduce PV output; battery resistance increase, capacity fade, and thermal issues can interact. Recommendation: use sensor context, history, and retrieved knowledge before escalating uncertain cases.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "IEA PVPS and UL battery safety references",
+      "source_url": "https://pvpmc.sandia.gov/app/uploads/sites/243/dlm_uploads/2022/12/Final-Report-IEA-PVPS-T13-19_2021_PV-Failure-Monitoring-2.pdf"
+    },
+    {
+      "id": "diagnostic_pv_001",
+      "title": "PV Low Power Diagnostic Pattern",
+      "content": "Low PV power should be interpreted with irradiance and temperature. If irradiance is low across the site, low power may be normal weather response. If irradiance is normal but one node underperforms, likely causes include partial shading, soiling, string loss, inverter limitation, or module degradation. Recommendation: compare power residuals against nearby nodes before issuing a high-severity decision.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "IEA PVPS Task 13 PV failure monitoring report",
+      "source_url": "https://pvpmc.sandia.gov/app/uploads/sites/243/dlm_uploads/2022/12/Final-Report-IEA-PVPS-T13-19_2021_PV-Failure-Monitoring-2.pdf"
+    },
+    {
+      "id": "diagnostic_pv_002",
+      "title": "PV Current Versus Voltage Interpretation",
+      "content": "A current drop with relatively stable voltage often supports shading or soiling. A sudden voltage abnormality with temperature rise can indicate bypass diode or module electrical fault. A near-zero current on one string suggests open circuit, fuse, connector, or disconnection. Recommendation: use voltage-current pattern plus timing and affected scope to separate optical, string, and component faults.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "IEA PVPS Task 13 PV failure monitoring report",
+      "source_url": "https://pvpmc.sandia.gov/app/uploads/sites/243/dlm_uploads/2022/12/Final-Report-IEA-PVPS-T13-19_2021_PV-Failure-Monitoring-2.pdf"
+    },
+    {
+      "id": "diagnostic_pv_003",
+      "title": "PV Soiling Versus Degradation Classifier Explanation",
+      "content": "Soiling and degradation can both present as reduced normalized output. Soiling usually changes over days or weeks and may recover after rain or cleaning. Degradation is slower and persistent over months or years. Recommendation: when the classifier predicts either class with medium confidence, retrieve history and cleaning/rain context before final recommendation.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "NREL PV soiling and reliability references",
+      "source_url": "https://www.nlr.gov/pv/soiling"
+    },
+    {
+      "id": "diagnostic_pv_004",
+      "title": "PV Inverter Versus Array-Side Fault Diagnosis",
+      "content": "If multiple strings drop together or AC output is abnormal while DC input appears available, the inverter or grid interface is more likely. If only one string or module group is affected, array-side faults such as shading, soiling, diode fault, or disconnection are more likely. Recommendation: ask the agent to reason over affected scope before recommending inverter replacement.",
+      "fault_type": "PV_InverterFault",
+      "severity": "warning",
+      "source": "IEA PVPS Task 13 PV failure monitoring report",
+      "source_url": "https://pvpmc.sandia.gov/app/uploads/sites/243/dlm_uploads/2022/12/Final-Report-IEA-PVPS-T13-19_2021_PV-Failure-Monitoring-2.pdf"
+    },
+    {
+      "id": "diagnostic_bess_001",
+      "title": "BESS Temperature Diagnostic Pattern",
+      "content": "Battery temperature must be interpreted with charge/discharge current and cooling state. High temperature during high current may indicate overload or inadequate cooling; high or rising temperature at modest current is more suspicious for internal cell or module fault. Recommendation: classify rapid or unexplained temperature rise as critical and retrieve thermal runaway guidance.",
+      "fault_type": "BESS_ThermalAnomaly",
+      "severity": "critical",
+      "source": "UL Research Institutes thermal runaway explanation",
+      "source_url": "https://ul.org/research-updates/what-is-thermal-runaway/"
+    },
+    {
+      "id": "diagnostic_bess_002",
+      "title": "BESS Resistance Versus Capacity Fade",
+      "content": "Internal resistance increase is most visible as voltage sag and heat under load, while capacity fade is visible as reduced usable energy or shorter runtime. Both can occur with aging. Recommendation: if voltage sag and heating dominate, prioritize resistance diagnostics; if runtime loss dominates without heat, prioritize capacity testing.",
+      "fault_type": "BESS_ResistanceIncrease",
+      "severity": "warning",
+      "source": "UL lithium-ion battery system safety guidelines",
+      "source_url": "https://www.ul.com/insights/safety-guidelines-large-lithium-ion-battery-systems"
+    },
+    {
+      "id": "diagnostic_bess_003",
+      "title": "BESS Cell Imbalance Diagnostic Pattern",
+      "content": "Cell imbalance is indicated by growing voltage spread, uneven SOC estimates, and premature charge or discharge cutoff. It can look like capacity fade at the pack level. Recommendation: retrieve cell-voltage spread history and balancing records before deciding whether the issue is imbalance, aging, or sensor/BMS error.",
+      "fault_type": "BESS_CellImbalance",
+      "severity": "warning",
+      "source": "UL lithium-ion battery system safety guidelines",
+      "source_url": "https://www.ul.com/insights/safety-guidelines-large-lithium-ion-battery-systems"
+    },
+    {
+      "id": "diagnostic_model_001",
+      "title": "Classifier Confidence and Alert Severity",
+      "content": "Model confidence should not be treated as the only severity signal. A medium-confidence prediction for a high-consequence condition such as thermal anomaly may still require urgent inspection, while a high-confidence normal prediction should still be checked against hard safety thresholds. Recommendation: combine predicted class, confidence, sensor threshold, and fault consequence.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "AgentPV alert contract and safety design",
+      "source_url": "local_project_requirements"
+    },
+    {
+      "id": "diagnostic_model_002",
+      "title": "Agent Reasoning Trace for Model Output",
+      "content": "A useful agent response should explain how the classifier output relates to sensor evidence. The reasoning trace should mention predicted fault class, confidence, key sensor readings, retrieved documents, and why the selected urgency is appropriate. Recommendation: reject vague recommendations that do not connect model output to evidence.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "AgentPV RAG and ReAct project requirement",
+      "source_url": "local_project_requirements"
+    },
+    {
+      "id": "diagnostic_model_003",
+      "title": "Ambiguous Scenario Handling for Agent Evaluation",
+      "content": "Ambiguous scenarios should not force overconfident recommendations. If evidence is incomplete or confidence is low, the agent should recommend additional checks such as comparing neighboring nodes, retrieving recent history, or inspecting trend data. Recommendation: score agents higher when they acknowledge ambiguity and request the right evidence.",
+      "fault_type": "General",
+      "severity": "info",
+      "source": "AgentPV evaluation requirement",
+      "source_url": "local_project_requirements"
+    }
+  ]
+}

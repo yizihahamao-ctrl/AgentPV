@@ -1,0 +1,9 @@
+.env*
+!.env.example
+*.npy
+*.log
+*.zip
+blind_rating/
+coordinator_only/
+generation_records/
+__pycache__/

@@ -1,0 +1,16 @@
+# ONNX dashboard runtime. Training and PyTorch fallbacks use requirements.txt.
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+scikit-learn==1.6.1
+onnxruntime==1.22.0
+pvlib==0.13.0
+h5py==3.13.0
+fastapi==0.115.12
+uvicorn==0.34.3
+streamlit==1.45.1
+pyarrow==20.0.0
+pydantic==2.11.5
+httpx==0.28.1
+requests==2.32.3
+python-dotenv==1.1.0

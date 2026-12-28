@@ -1,0 +1,507 @@
+{
+  "schema_version": "2.1",
+  "dataset_version": "phase2-design-v2-2026-10-19",
+  "source_design": "AgentPV Revision Memo Final 3 Table 2 and Execution Plan Phase 2",
+  "fixture_status": "candidate_design_corrected_before_freeze",
+  "generator_seed": 20261012,
+  "episode_length": 140,
+  "split_policy": "device-and-episode grouped before window extraction",
+  "split_counts_per_class": {
+    "train": 3,
+    "val": 1,
+    "test": 1
+  },
+  "feature_order": [
+    "irradiance",
+    "temperature",
+    "voltage",
+    "current",
+    "power",
+    "soc",
+    "internal_resistance",
+    "capacity"
+  ],
+  "episodes": [
+    {
+      "episode_id": "p2-train-00-00",
+      "device_id": "pv-train-00-00",
+      "split": "train",
+      "class_id": 0,
+      "fault_class": "PV_Normal",
+      "episode_hash": "f73fa9b93848895e9db74917ac6a4bd1c0d0e098ca1e4d097d505f4987451a8b"
+    },
+    {
+      "episode_id": "p2-train-00-01",
+      "device_id": "pv-train-00-01",
+      "split": "train",
+      "class_id": 0,
+      "fault_class": "PV_Normal",
+      "episode_hash": "40af4fa3de6f0d1c795f6fa35c5001566c5f08be2c896b8ee492b8bb776117ac"
+    },
+    {
+      "episode_id": "p2-train-00-02",
+      "device_id": "pv-train-00-02",
+      "split": "train",
+      "class_id": 0,
+      "fault_class": "PV_Normal",
+      "episode_hash": "77936bf725a6bcad7b10deae099a915287414899bd2a2c7c3b8038bca5d56f1c"
+    },
+    {
+      "episode_id": "p2-train-01-00",
+      "device_id": "pv-train-01-00",
+      "split": "train",
+      "class_id": 1,
+      "fault_class": "PV_PartialShading",
+      "episode_hash": "944bc363262f7abb5d37951dbd939109dd0d9bce18ed1b8fe838a3f73eae7c32"
+    },
+    {
+      "episode_id": "p2-train-01-01",
+      "device_id": "pv-train-01-01",
+      "split": "train",
+      "class_id": 1,
+      "fault_class": "PV_PartialShading",
+      "episode_hash": "5a358e646399bd51ee47a805eea1fa002d42f6a06ef59d934690ca43ce053297"
+    },
+    {
+      "episode_id": "p2-train-01-02",
+      "device_id": "pv-train-01-02",
+      "split": "train",
+      "class_id": 1,
+      "fault_class": "PV_PartialShading",
+      "episode_hash": "3b883f4a564e5acd18483d8e06eabbd5b82cb576b6f21da79f0d15db690a8d82"
+    },
+    {
+      "episode_id": "p2-train-02-00",
+      "device_id": "pv-train-02-00",
+      "split": "train",
+      "class_id": 2,
+      "fault_class": "PV_Soiling",
+      "episode_hash": "3da3241f267f59a06f091ae45094d6beda133cf3034f082c1a409fdf61786d3b"
+    },
+    {
+      "episode_id": "p2-train-02-01",
+      "device_id": "pv-train-02-01",
+      "split": "train",
+      "class_id": 2,
+      "fault_class": "PV_Soiling",
+      "episode_hash": "6b82e6db92dd3fc1bbbcd55972040a2a7d68c8f24e04e506d42b977c79a324e9"
+    },
+    {
+      "episode_id": "p2-train-02-02",
+      "device_id": "pv-train-02-02",
+      "split": "train",
+      "class_id": 2,
+      "fault_class": "PV_Soiling",
+      "episode_hash": "5665b23e613a3b974823b5b63259b6d543782f77a7310de139dc6948f6165fc1"
+    },
+    {
+      "episode_id": "p2-train-03-00",
+      "device_id": "pv-train-03-00",
+      "split": "train",
+      "class_id": 3,
+      "fault_class": "PV_BypassDiodeFault",
+      "episode_hash": "2b5586b0430e832e0b18702cd8865ae0ebbb644eb4912f399095aba4e504f4ee"
+    },
+    {
+      "episode_id": "p2-train-03-01",
+      "device_id": "pv-train-03-01",
+      "split": "train",
+      "class_id": 3,
+      "fault_class": "PV_BypassDiodeFault",
+      "episode_hash": "4e5b67158538b81123ea9004c370248cc9c61e67ca44fe847731dbcb936e8771"
+    },
+    {
+      "episode_id": "p2-train-03-02",
+      "device_id": "pv-train-03-02",
+      "split": "train",
+      "class_id": 3,
+      "fault_class": "PV_BypassDiodeFault",
+      "episode_hash": "8bf36f68c4dac40e3955f004da4c6d5e2c15bb74f4de5d9f050194e7ddaa6f09"
+    },
+    {
+      "episode_id": "p2-train-04-00",
+      "device_id": "pv-train-04-00",
+      "split": "train",
+      "class_id": 4,
+      "fault_class": "PV_StringDisconnection",
+      "episode_hash": "bf1e5895d6fe4b274c4fda3672515828601f2fbb01af65c284734358c83bd550"
+    },
+    {
+      "episode_id": "p2-train-04-01",
+      "device_id": "pv-train-04-01",
+      "split": "train",
+      "class_id": 4,
+      "fault_class": "PV_StringDisconnection",
+      "episode_hash": "e2ef402eedd958d447c72d6af1b25eb5ed542c0b9a210d6b99fa89b8a68a60f7"
+    },
+    {
+      "episode_id": "p2-train-04-02",
+      "device_id": "pv-train-04-02",
+      "split": "train",
+      "class_id": 4,
+      "fault_class": "PV_StringDisconnection",
+      "episode_hash": "e2c505d210ed627edffbecde90c35c4cf9a7544e4ae5533a57702c9914b63721"
+    },
+    {
+      "episode_id": "p2-train-05-00",
+      "device_id": "pv-train-05-00",
+      "split": "train",
+      "class_id": 5,
+      "fault_class": "PV_InverterFault",
+      "episode_hash": "cebf17291e7b5954e73b63e6b12a451e25b1a7d5e380c5ece61f322a7072ed0d"
+    },
+    {
+      "episode_id": "p2-train-05-01",
+      "device_id": "pv-train-05-01",
+      "split": "train",
+      "class_id": 5,
+      "fault_class": "PV_InverterFault",
+      "episode_hash": "55bdf41c7f4d709182fd383acb72bb5c879562f117d55411a51318017ae0c2af"
+    },
+    {
+      "episode_id": "p2-train-05-02",
+      "device_id": "pv-train-05-02",
+      "split": "train",
+      "class_id": 5,
+      "fault_class": "PV_InverterFault",
+      "episode_hash": "de21bbae443134df89d4966d8761eecd016ebe976410504682580c1907b2a9cc"
+    },
+    {
+      "episode_id": "p2-train-06-00",
+      "device_id": "pv-train-06-00",
+      "split": "train",
+      "class_id": 6,
+      "fault_class": "PV_Degradation",
+      "episode_hash": "f581f71cf9d396618309044a900789a975f79b30745e4c19bcf6d7733f0a6ab0"
+    },
+    {
+      "episode_id": "p2-train-06-01",
+      "device_id": "pv-train-06-01",
+      "split": "train",
+      "class_id": 6,
+      "fault_class": "PV_Degradation",
+      "episode_hash": "8d82b63432641c292857fccdb312a9c7f3385189578aaabdc2d11f81107a5ee3"
+    },
+    {
+      "episode_id": "p2-train-06-02",
+      "device_id": "pv-train-06-02",
+      "split": "train",
+      "class_id": 6,
+      "fault_class": "PV_Degradation",
+      "episode_hash": "d9214c176d40a1b1f72c17164d9866104286ce546551e84a317ac2d63c8159e9"
+    },
+    {
+      "episode_id": "p2-train-07-00",
+      "device_id": "bess-train-07-00",
+      "split": "train",
+      "class_id": 7,
+      "fault_class": "BESS_Normal",
+      "episode_hash": "2a75d1716d358530ff6fe83d0acb426fea72e250a46161f644858bdb163ebde0"
+    },
+    {
+      "episode_id": "p2-train-07-01",
+      "device_id": "bess-train-07-01",
+      "split": "train",
+      "class_id": 7,
+      "fault_class": "BESS_Normal",
+      "episode_hash": "74fb47fa3dc5030d15e3a43c517fa833fbfbbe5136474965814311a0712f1c44"
+    },
+    {
+      "episode_id": "p2-train-07-02",
+      "device_id": "bess-train-07-02",
+      "split": "train",
+      "class_id": 7,
+      "fault_class": "BESS_Normal",
+      "episode_hash": "a4041a128d3f77b8edfd3e0a7e9857f70004e4b4e420da99763400ea0da3711b"
+    },
+    {
+      "episode_id": "p2-train-08-00",
+      "device_id": "bess-train-08-00",
+      "split": "train",
+      "class_id": 8,
+      "fault_class": "BESS_CapacityFade",
+      "episode_hash": "ec11600f6ae6d727e3516264c54dbb25f7bdc6cc848273b4707758b119751d54"
+    },
+    {
+      "episode_id": "p2-train-08-01",
+      "device_id": "bess-train-08-01",
+      "split": "train",
+      "class_id": 8,
+      "fault_class": "BESS_CapacityFade",
+      "episode_hash": "796b112ff50183caf6cce268351e4001272f420bbe0427fd5cb1c82ea737d8ce"
+    },
+    {
+      "episode_id": "p2-train-08-02",
+      "device_id": "bess-train-08-02",
+      "split": "train",
+      "class_id": 8,
+      "fault_class": "BESS_CapacityFade",
+      "episode_hash": "fadac267ff59797477410dbacfac3770524020a1f8a9ca88332c8ba10ebd21e1"
+    },
+    {
+      "episode_id": "p2-train-09-00",
+      "device_id": "bess-train-09-00",
+      "split": "train",
+      "class_id": 9,
+      "fault_class": "BESS_ResistanceIncrease",
+      "episode_hash": "d8b0dc455f600ebc3d35acadaaebb204055cb1e8e347d118c68539cf5bb234d6"
+    },
+    {
+      "episode_id": "p2-train-09-01",
+      "device_id": "bess-train-09-01",
+      "split": "train",
+      "class_id": 9,
+      "fault_class": "BESS_ResistanceIncrease",
+      "episode_hash": "6ff22acc932ca2dc13a12b8b21cfd4015e8277b77ad8c9fa6e03d19e4efef145"
+    },
+    {
+      "episode_id": "p2-train-09-02",
+      "device_id": "bess-train-09-02",
+      "split": "train",
+      "class_id": 9,
+      "fault_class": "BESS_ResistanceIncrease",
+      "episode_hash": "10e1ff985ae697c0f63ecbb61867fa0b092ea89572a3019f1caf0bc46a5781f6"
+    },
+    {
+      "episode_id": "p2-train-10-00",
+      "device_id": "bess-train-10-00",
+      "split": "train",
+      "class_id": 10,
+      "fault_class": "BESS_ThermalAnomaly",
+      "episode_hash": "80dc86560dfda8ed262f838c4f2ec04ab458a6752671c3bda5cb5eef79278928"
+    },
+    {
+      "episode_id": "p2-train-10-01",
+      "device_id": "bess-train-10-01",
+      "split": "train",
+      "class_id": 10,
+      "fault_class": "BESS_ThermalAnomaly",
+      "episode_hash": "9a7c3db18eca3ef7012d197d3acdcd25f7170108e46dfcc2f41cfbd3a48558f9"
+    },
+    {
+      "episode_id": "p2-train-10-02",
+      "device_id": "bess-train-10-02",
+      "split": "train",
+      "class_id": 10,
+      "fault_class": "BESS_ThermalAnomaly",
+      "episode_hash": "2dbc5bc17b6b2de5815b9b14bf05c075583bd4649af6f44d9672c36635d2c90e"
+    },
+    {
+      "episode_id": "p2-train-11-00",
+      "device_id": "bess-train-11-00",
+      "split": "train",
+      "class_id": 11,
+      "fault_class": "BESS_CellImbalance",
+      "episode_hash": "d12db2d287a9d1b2afd93de229284049569fa8ff3d5ed38ce70af129f785d145"
+    },
+    {
+      "episode_id": "p2-train-11-01",
+      "device_id": "bess-train-11-01",
+      "split": "train",
+      "class_id": 11,
+      "fault_class": "BESS_CellImbalance",
+      "episode_hash": "2bc4c70f1d51b9f66ab5aa87ca9c865c5bd08f150af9637330cb675de34b461d"
+    },
+    {
+      "episode_id": "p2-train-11-02",
+      "device_id": "bess-train-11-02",
+      "split": "train",
+      "class_id": 11,
+      "fault_class": "BESS_CellImbalance",
+      "episode_hash": "84de261ac59d3f67bf21add0cc14b7d38a6df3eb894132d6b2324005e75327a1"
+    },
+    {
+      "episode_id": "p2-val-00-00",
+      "device_id": "pv-val-00-00",
+      "split": "val",
+      "class_id": 0,
+      "fault_class": "PV_Normal",
+      "episode_hash": "c8a4fb8487fb39c78593908229f5ac45d9f728d9fb061c4cd17735fb04705fd0"
+    },
+    {
+      "episode_id": "p2-val-01-00",
+      "device_id": "pv-val-01-00",
+      "split": "val",
+      "class_id": 1,
+      "fault_class": "PV_PartialShading",
+      "episode_hash": "b57c3a7e48e96ef2adc10f5ad3ce1f7787944d98082773d4aee0c86ef222f73f"
+    },
+    {
+      "episode_id": "p2-val-02-00",
+      "device_id": "pv-val-02-00",
+      "split": "val",
+      "class_id": 2,
+      "fault_class": "PV_Soiling",
+      "episode_hash": "98158a9fd09d3c518dce299bd63dcb0e563471a71c3b80baf8ad858c315a511d"
+    },
+    {
+      "episode_id": "p2-val-03-00",
+      "device_id": "pv-val-03-00",
+      "split": "val",
+      "class_id": 3,
+      "fault_class": "PV_BypassDiodeFault",
+      "episode_hash": "6ab1fa5d318744ccd877319adce5a75da9f6ec1b167a842cd96ab107d119f9f4"
+    },
+    {
+      "episode_id": "p2-val-04-00",
+      "device_id": "pv-val-04-00",
+      "split": "val",
+      "class_id": 4,
+      "fault_class": "PV_StringDisconnection",
+      "episode_hash": "c6369695371c49302a3db746f10f7faac0fc1f0f9e038c7351894006808f5c4c"
+    },
+    {
+      "episode_id": "p2-val-05-00",
+      "device_id": "pv-val-05-00",
+      "split": "val",
+      "class_id": 5,
+      "fault_class": "PV_InverterFault",
+      "episode_hash": "d520194b675e61090551dbaa0ec41afdfabf631f40c994ed5586db7ab2d8dd14"
+    },
+    {
+      "episode_id": "p2-val-06-00",
+      "device_id": "pv-val-06-00",
+      "split": "val",
+      "class_id": 6,
+      "fault_class": "PV_Degradation",
+      "episode_hash": "63692328b6d31370cd6591dc863b9bf0ce7329281b513f57503b2076bf0c5a55"
+    },
+    {
+      "episode_id": "p2-val-07-00",
+      "device_id": "bess-val-07-00",
+      "split": "val",
+      "class_id": 7,
+      "fault_class": "BESS_Normal",
+      "episode_hash": "4b9637cfd3e858a882a1822d36da47fc7e53930feb589edce82c8293b1956db0"
+    },
+    {
+      "episode_id": "p2-val-08-00",
+      "device_id": "bess-val-08-00",
+      "split": "val",
+      "class_id": 8,
+      "fault_class": "BESS_CapacityFade",
+      "episode_hash": "f3179423200957c8a07f380fda1ee470a1dc8211ca85baeaff2b2ddb140308f2"
+    },
+    {
+      "episode_id": "p2-val-09-00",
+      "device_id": "bess-val-09-00",
+      "split": "val",
+      "class_id": 9,
+      "fault_class": "BESS_ResistanceIncrease",
+      "episode_hash": "2fac1b9f9181189afe2565b244f4923d5841230c7313bae62572a1200029b16a"
+    },
+    {
+      "episode_id": "p2-val-10-00",
+      "device_id": "bess-val-10-00",
+      "split": "val",
+      "class_id": 10,
+      "fault_class": "BESS_ThermalAnomaly",
+      "episode_hash": "e3b128fab439cf567dc9246e03b9b5418482f474e1a0a22d880c82276fa70b9a"
+    },
+    {
+      "episode_id": "p2-val-11-00",
+      "device_id": "bess-val-11-00",
+      "split": "val",
+      "class_id": 11,
+      "fault_class": "BESS_CellImbalance",
+      "episode_hash": "2f9a1ac3203e241234f8bebeb712efafd2693b6f518cee21ec89a104437a727f"
+    },
+    {
+      "episode_id": "p2-test-00-00",
+      "device_id": "pv-test-00-00",
+      "split": "test",
+      "class_id": 0,
+      "fault_class": "PV_Normal",
+      "episode_hash": "19d498a0827414899e4faa73d4f3c6331fc074f2a46058cc050fa640f4e3f6d6"
+    },
+    {
+      "episode_id": "p2-test-01-00",
+      "device_id": "pv-test-01-00",
+      "split": "test",
+      "class_id": 1,
+      "fault_class": "PV_PartialShading",
+      "episode_hash": "161841a6d983bfac32d096a372382e975469809bdccab5819f96bccbf110309a"
+    },
+    {
+      "episode_id": "p2-test-02-00",
+      "device_id": "pv-test-02-00",
+      "split": "test",
+      "class_id": 2,
+      "fault_class": "PV_Soiling",
+      "episode_hash": "a0e81ccc8bb6aecfa30ccd48300d91d49e84f39ca86c0f72fb256ebeba8e2c70"
+    },
+    {
+      "episode_id": "p2-test-03-00",
+      "device_id": "pv-test-03-00",
+      "split": "test",
+      "class_id": 3,
+      "fault_class": "PV_BypassDiodeFault",
+      "episode_hash": "6dc9dc10f99368533804e84c843f642e3ab849bed0d3f5b26ca0c9c6662a8c24"
+    },
+    {
+      "episode_id": "p2-test-04-00",
+      "device_id": "pv-test-04-00",
+      "split": "test",
+      "class_id": 4,
+      "fault_class": "PV_StringDisconnection",
+      "episode_hash": "c7d3a988644533951ad62a879ad623fa8127b6975388a4b1c13976919543d1d9"
+    },
+    {
+      "episode_id": "p2-test-05-00",
+      "device_id": "pv-test-05-00",
+      "split": "test",
+      "class_id": 5,
+      "fault_class": "PV_InverterFault",
+      "episode_hash": "a8769dc3c6f225f11cde78e4ee512331b616b5375d033ea497eea7ce603ce24c"
+    },
+    {
+      "episode_id": "p2-test-06-00",
+      "device_id": "pv-test-06-00",
+      "split": "test",
+      "class_id": 6,
+      "fault_class": "PV_Degradation",
+      "episode_hash": "56f608e5d6b406542bcfb24051d70d20008a0e63c345fc4005f9faa2235ca363"
+    },
+    {
+      "episode_id": "p2-test-07-00",
+      "device_id": "bess-test-07-00",
+      "split": "test",
+      "class_id": 7,
+      "fault_class": "BESS_Normal",
+      "episode_hash": "ab7c8d332e632a7717363ad02194e74f957bf0a9f448dd40686441e39cb14360"
+    },
+    {
+      "episode_id": "p2-test-08-00",
+      "device_id": "bess-test-08-00",
+      "split": "test",
+      "class_id": 8,
+      "fault_class": "BESS_CapacityFade",
+      "episode_hash": "477943147b649869a43c81f7fed31070f2a87270aba384b1ead685de8706bcac"
+    },
+    {
+      "episode_id": "p2-test-09-00",
+      "device_id": "bess-test-09-00",
+      "split": "test",
+      "class_id": 9,
+      "fault_class": "BESS_ResistanceIncrease",
+      "episode_hash": "9cfd4a2679627ce2a8a9609d2fcbb631f69fcef34d67a7856e2171cbfe3b100f"
+    },
+    {
+      "episode_id": "p2-test-10-00",
+      "device_id": "bess-test-10-00",
+      "split": "test",
+      "class_id": 10,
+      "fault_class": "BESS_ThermalAnomaly",
+      "episode_hash": "d8ff71f8048b6b5033936d4e380d7f6bfebd5f557ed78622c1d9f8737f252aa8"
+    },
+    {
+      "episode_id": "p2-test-11-00",
+      "device_id": "bess-test-11-00",
+      "split": "test",
+      "class_id": 11,
+      "fault_class": "BESS_CellImbalance",
+      "episode_hash": "d355b906c7bec70b79a6a6a0da96e68d3edc7214456726b277b3f320f6124c1a"
+    }
+  ],
+  "manifest_hash": "491d79c2c77b7619b7933ce1fc0260b7a2b93dcb6c680ca959f656677ae56e72"
+}

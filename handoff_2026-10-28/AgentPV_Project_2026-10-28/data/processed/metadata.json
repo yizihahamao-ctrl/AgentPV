@@ -1,0 +1,99 @@
+{
+  "n_classes": 12,
+  "class_mapping": {
+    "0": "PV_Normal",
+    "1": "PV_PartialShading",
+    "2": "PV_Soiling",
+    "3": "PV_BypassDiodeFault",
+    "4": "PV_StringDisconnection",
+    "5": "PV_InverterFault",
+    "6": "PV_Degradation",
+    "7": "BESS_Normal",
+    "8": "BESS_CapacityFade",
+    "9": "BESS_ResistanceIncrease",
+    "10": "BESS_ThermalAnomaly",
+    "11": "BESS_CellImbalance"
+  },
+  "feature_cols": [
+    "irradiance",
+    "temperature",
+    "voltage",
+    "current",
+    "power",
+    "soc",
+    "internal_resistance",
+    "capacity"
+  ],
+  "window_size": 50,
+  "step": 10,
+  "random_seed": 42,
+  "raw_samples_per_class": 42040,
+  "total_samples": 50400,
+  "train_samples": 35280,
+  "val_samples": 7560,
+  "test_samples": 7560,
+  "operating_conditions": {
+    "low_irradiance": "PV irradiance below 400 W/m2 or low-power operating period",
+    "high_irradiance": "PV irradiance above 700 W/m2 during strong sun",
+    "high_temperature": "PV/BESS temperature above nominal operating baseline",
+    "charge_discharge_variation": "BESS current includes charging and discharging cases"
+  },
+  "class_distribution": {
+    "PV_Normal": 4200,
+    "PV_PartialShading": 4200,
+    "PV_Soiling": 4200,
+    "PV_BypassDiodeFault": 4200,
+    "PV_StringDisconnection": 4200,
+    "PV_InverterFault": 4200,
+    "PV_Degradation": 4200,
+    "BESS_Normal": 4200,
+    "BESS_CapacityFade": 4200,
+    "BESS_ResistanceIncrease": 4200,
+    "BESS_ThermalAnomaly": 4200,
+    "BESS_CellImbalance": 4200
+  },
+  "split_class_distribution": {
+    "train": {
+      "PV_Normal": 2940,
+      "PV_PartialShading": 2940,
+      "PV_Soiling": 2940,
+      "PV_BypassDiodeFault": 2940,
+      "PV_StringDisconnection": 2940,
+      "PV_InverterFault": 2940,
+      "PV_Degradation": 2940,
+      "BESS_Normal": 2940,
+      "BESS_CapacityFade": 2940,
+      "BESS_ResistanceIncrease": 2940,
+      "BESS_ThermalAnomaly": 2940,
+      "BESS_CellImbalance": 2940
+    },
+    "val": {
+      "PV_Normal": 630,
+      "PV_PartialShading": 630,
+      "PV_Soiling": 630,
+      "PV_BypassDiodeFault": 630,
+      "PV_StringDisconnection": 630,
+      "PV_InverterFault": 630,
+      "PV_Degradation": 630,
+      "BESS_Normal": 630,
+      "BESS_CapacityFade": 630,
+      "BESS_ResistanceIncrease": 630,
+      "BESS_ThermalAnomaly": 630,
+      "BESS_CellImbalance": 630
+    },
+    "test": {
+      "PV_Normal": 630,
+      "PV_PartialShading": 630,
+      "PV_Soiling": 630,
+      "PV_BypassDiodeFault": 630,
+      "PV_StringDisconnection": 630,
+      "PV_InverterFault": 630,
+      "PV_Degradation": 630,
+      "BESS_Normal": 630,
+      "BESS_CapacityFade": 630,
+      "BESS_ResistanceIncrease": 630,
+      "BESS_ThermalAnomaly": 630,
+      "BESS_CellImbalance": 630
+    }
+  }
+}

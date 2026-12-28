@@ -1,0 +1,152 @@
+{
+  "NREL PV reliability and system performance research": {
+    "authors": "National Renewable Energy Laboratory (NREL), PV Reliability and System Performance research team",
+    "study_or_project": "PV reliability, component stress testing, long-term performance monitoring, and system failure research.",
+    "experiment_or_scope": "Studies PV modules, inverters, and components under stressors such as thermal cycling, heat, moisture, mechanical loading, system voltage, and ultraviolet/full-spectrum light.",
+    "relevance_to_agentpv": "Supports normal PV baselines, inverter/protection interpretation, and reliability-oriented maintenance recommendations."
+  },
+  "NREL PV performance research": {
+    "authors": "National Renewable Energy Laboratory (NREL), PV performance and solar resource testing researchers",
+    "study_or_project": "Real-time PV solar resource testing and performance monitoring.",
+    "experiment_or_scope": "Uses PV performance and solar resource measurements to compare actual PV output against expected irradiance- and temperature-driven behavior.",
+    "relevance_to_agentpv": "Supports trend-based monitoring instead of overreacting to single low-power readings."
+  },
+  "IEA PVPS Task 13 PV failure monitoring report": {
+    "authors": "IEA PVPS Task 13 expert contributors",
+    "study_or_project": "The Use of Advanced Algorithms in PV Failure Monitoring, Report IEA-PVPS T13-19:2021.",
+    "experiment_or_scope": "Reviews advanced algorithmic approaches for PV failure monitoring, fault signatures, and diagnostic workflows across PV systems.",
+    "relevance_to_agentpv": "Supports PV fault taxonomy, partial shading, string disconnection, inverter faults, and ambiguous low-power diagnosis."
+  },
+  "NREL Photovoltaic Module Soiling Map": {
+    "authors": "National Renewable Energy Laboratory (NREL), PV soiling and performance researchers",
+    "study_or_project": "Photovoltaic module soiling loss mapping and soiling impact research.",
+    "experiment_or_scope": "Documents how dust and surface contamination reduce PV output and how soiling effects vary by location and environment.",
+    "relevance_to_agentpv": "Supports soiling diagnosis, cleaning prioritization, and distinguishing soiling from degradation."
+  },
+  "NIST PV soiling loss modeling publication": {
+    "authors": "Greg P. Smestad, Thomas Germer, Hameed Alrashidi, Eduardo F. Fernandez, Sumon Dey, Paidisetty S. Kumar, Honey Brahma, Aritra Ghosh, Nazmi Sellami, Ibrahim A. Hassan, Amal Kasry, Bala Pesala, S. Senthilarasu, Florencia Almonacid, K. S. Reddy, Tapas K. Mallick, Leonardo Micheli",
+    "study_or_project": "Modelling photovoltaic soiling losses through optical characterization, Scientific Reports, 2020.",
+    "experiment_or_scope": "Compared naturally accumulated soiling on PV glass coupons from seven global locations and measured spectral hemispherical transmittance with a spectrophotometer.",
+    "relevance_to_agentpv": "Supports the explanation that soiling reduces transmitted light and should be validated with weather, rain, cleaning, and normalized performance trends."
+  },
+  "NREL bypass diode thermal reliability study": {
+    "authors": "Jennifer Kurtz and Z. Zhang, National Renewable Energy Laboratory (NREL)",
+    "study_or_project": "The Thermal Reliability Study of Bypass Diodes in Photovoltaic Modules, 2013 PV Module Reliability Workshop poster.",
+    "experiment_or_scope": "Performed high-temperature durability and thermal cycling testing on selected bypass diodes to study thermal design and long-term reliability.",
+    "relevance_to_agentpv": "Supports critical handling of bypass diode faults, hot-spot risk, and thermal imaging inspection recommendations."
+  },
+  "NREL PV module failure and degradation news summary": {
+    "authors": "National Renewable Energy Laboratory (NREL)",
+    "study_or_project": "PV module failure, degradation, and reliability communication from NREL research programs.",
+    "experiment_or_scope": "Summarizes PV panel degradation and failure mechanisms observed in reliability studies and field performance research.",
+    "relevance_to_agentpv": "Supports degradation trend interpretation and hot-spot/failure risk explanation."
+  },
+  "NFPA 70E electrical safety overview": {
+    "authors": "National Fire Protection Association (NFPA)",
+    "study_or_project": "NFPA 70E electrical safety standard overview.",
+    "experiment_or_scope": "Defines electrical safety practices for energized electrical work, including shock and arc-flash risk management.",
+    "relevance_to_agentpv": "Supports safety language for PV string faults, isolation, PPE, and qualified-personnel recommendations."
+  },
+  "NFPA 70E electrical safety standard page": {
+    "authors": "National Fire Protection Association (NFPA)",
+    "study_or_project": "NFPA 70E electrical safety standard page.",
+    "experiment_or_scope": "Provides standard context for safe work practices around electrical hazards.",
+    "relevance_to_agentpv": "Supports general PV/BESS maintenance safety guidance."
+  },
+  "UL Solutions lithium-ion battery system safety guidelines": {
+    "authors": "UL Solutions",
+    "study_or_project": "Safety guidelines for large lithium-ion battery systems.",
+    "experiment_or_scope": "Summarizes safety concerns, system-level controls, and operational guidance for large lithium-ion battery installations.",
+    "relevance_to_agentpv": "Supports BESS operating envelope, capacity fade action, resistance increase, thermal anomaly response, and cell imbalance handling."
+  },
+  "UL lithium-ion battery system safety guidelines": {
+    "authors": "UL Solutions",
+    "study_or_project": "Safety guidelines for large lithium-ion battery systems.",
+    "experiment_or_scope": "Summarizes safety concerns, system-level controls, and operational guidance for large lithium-ion battery installations.",
+    "relevance_to_agentpv": "Supports BESS resistance/capacity-fade diagnosis and cell imbalance diagnostic patterns."
+  },
+  "NFPA Research Foundation BESS hazards report": {
+    "authors": "Fire Protection Research Foundation / NFPA Research Foundation",
+    "study_or_project": "Landscape of Battery Energy Storage System Hazards and Mitigation Strategies.",
+    "experiment_or_scope": "Reviews BESS hazard scenarios, mitigation strategies, thermal runaway, fire, explosion, emergency response, and applicable standards.",
+    "relevance_to_agentpv": "Supports high-stakes BESS thermal anomaly escalation and safe degradation behavior."
+  },
+  "Battery University lithium-ion safety and aging background": {
+    "authors": "Battery University / Cadex Electronics",
+    "study_or_project": "Lithium-ion safety and aging background article.",
+    "experiment_or_scope": "Explains lithium-ion aging, safety concerns, heat, abuse conditions, and degradation mechanisms in practical terms.",
+    "relevance_to_agentpv": "Supports capacity fade, aging, and conservative battery maintenance recommendations."
+  },
+  "Battery University lithium-ion safety concerns": {
+    "authors": "Battery University / Cadex Electronics",
+    "study_or_project": "Lithium-ion safety concerns article.",
+    "experiment_or_scope": "Explains safety risks associated with lithium-ion batteries, including abuse conditions and failure consequences.",
+    "relevance_to_agentpv": "Supports cell imbalance risk and conservative escalation when imbalance is paired with heat or BMS alarms."
+  },
+  "UL Research Institutes thermal runaway explanation": {
+    "authors": "UL Research Institutes",
+    "study_or_project": "What is thermal runaway?",
+    "experiment_or_scope": "Explains the thermal runaway process, including uncontrolled heat generation, propagation risk, and safety implications.",
+    "relevance_to_agentpv": "Supports critical BESS thermal anomaly reasoning and immediate response recommendations."
+  },
+  "UL Solutions overview of UL 9540A and NFPA 855": {
+    "authors": "UL Solutions",
+    "study_or_project": "Understanding UL 9540A and NFPA 855.",
+    "experiment_or_scope": "Explains stationary energy storage safety standards, including thermal runaway propagation testing and installation requirements.",
+    "relevance_to_agentpv": "Supports fire-safety standard references for critical BESS thermal events."
+  },
+  "AgentPV project alert contract and safety design": {
+    "authors": "CPS 5802 AgentPV project specification, Instructor: Dr. Omar Dib",
+    "study_or_project": "AgentPV course project alert schema and safety design requirement.",
+    "experiment_or_scope": "Defines the structured JSON alert contract and monitor/warning/critical severity levels.",
+    "relevance_to_agentpv": "Supports alert schema compliance and severity mapping."
+  },
+  "AgentPV alert contract and safety design": {
+    "authors": "CPS 5802 AgentPV project specification, Instructor: Dr. Omar Dib",
+    "study_or_project": "AgentPV course project alert schema and safety design requirement.",
+    "experiment_or_scope": "Defines the structured JSON alert contract and monitor/warning/critical severity levels.",
+    "relevance_to_agentpv": "Supports classifier confidence and alert severity interpretation."
+  },
+  "NREL reliability engineering and BESS safety references": {
+    "authors": "National Renewable Energy Laboratory (NREL) and BESS safety reference sources",
+    "study_or_project": "Reliability engineering concepts applied to simplified remaining useful life estimation.",
+    "experiment_or_scope": "Combines reliability-oriented fault history concepts with conservative BESS/PV maintenance logic.",
+    "relevance_to_agentpv": "Supports the simplified RUL estimation tool."
+  },
+  "AgentPV project RAG requirement": {
+    "authors": "CPS 5802 AgentPV project specification, Instructor: Dr. Omar Dib",
+    "study_or_project": "AgentPV course project RAG requirement.",
+    "experiment_or_scope": "Requires a knowledge base, retrieval, source traceability, and grounded LLM recommendations.",
+    "relevance_to_agentpv": "Supports source citation and auditability in recommendations."
+  },
+  "AgentPV project integration requirement": {
+    "authors": "CPS 5802 AgentPV project specification, Instructor: Dr. Omar Dib",
+    "study_or_project": "AgentPV course project integration requirement.",
+    "experiment_or_scope": "Requires edge/cloud integration, latency measurement, concurrent simulated nodes, and graceful degradation.",
+    "relevance_to_agentpv": "Supports fallback behavior when the cloud agent or LLM is unavailable."
+  },
+  "IEA PVPS and UL battery safety references": {
+    "authors": "IEA PVPS Task 13 contributors and UL safety authors",
+    "study_or_project": "Combined PV fault monitoring and battery safety reference basis.",
+    "experiment_or_scope": "Combines PV failure-monitoring logic with BESS safety logic for ambiguous cross-domain cases.",
+    "relevance_to_agentpv": "Supports ambiguous fault diagnosis across PV and BESS symptoms."
+  },
+  "NREL PV soiling and reliability references": {
+    "authors": "National Renewable Energy Laboratory (NREL)",
+    "study_or_project": "PV soiling and reliability reference material.",
+    "experiment_or_scope": "Summarizes soiling, degradation, and reliability concepts used to distinguish gradual PV performance losses.",
+    "relevance_to_agentpv": "Supports soiling-versus-degradation classifier explanations."
+  },
+  "AgentPV RAG and ReAct project requirement": {
+    "authors": "CPS 5802 AgentPV project specification, Instructor: Dr. Omar Dib",
+    "study_or_project": "AgentPV course project RAG and ReAct loop requirement.",
+    "experiment_or_scope": "Requires Observe, Reason, Act, Reflect, and Report steps with an explicit reasoning trace.",
+    "relevance_to_agentpv": "Supports the agent reasoning trace displayed in the dashboard."
+  },
+  "AgentPV evaluation requirement": {
+    "authors": "CPS 5802 AgentPV project specification, Instructor: Dr. Omar Dib",
+    "study_or_project": "AgentPV course project agent evaluation requirement.",
+    "experiment_or_scope": "Requires operational scenarios, scoring dimensions, ambiguous cases, and ablation studies.",
+    "relevance_to_agentpv": "Supports evaluation and ambiguous scenario handling."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "protocol_id": "agentpv-p2-pilot-2026-10-19-v3",
+  "protocol_status": "fixed_restart_after_aborted_output_cap_shakedown",
+  "input_context_length_tokens": 16384,
+  "temperature": 0.2,
+  "output_token_cap": 2048,
+  "timeout_seconds_per_attempt": 180,
+  "repair_policy": {
+    "maximum_controlled_repair_attempts": 1,
+    "trigger": "machine-checkable schema or evidence-contract violation",
+    "failed_repair_action": "deterministic safety fallback",
+    "baseline_applicability": "The same budget is recorded for all conditions; the unconstrained baseline does not invoke a schema repair by design."
+  },
+  "retrieval_protocol": {
+    "domain_filter": "exclude cross-domain before snapshot",
+    "minimum_raw_tfidf_cosine_score": 0.1,
+    "numeric_sensor_values_in_query": false,
+    "retrieved_passage_cap": 3
+  },
+  "conditions": [
+    "two_mechanism_method",
+    "unconstrained_generation",
+    "no_retrieval_baseline"
+  ],
+  "backends": [
+    {
+      "provider": "deepseek",
+      "model_id": "deepseek-flash",
+      "model_version_at_protocol_lock": "DeepSeek-V4.1-Flash-1017 per official API documentation on 2026-10-19",
+      "version_verification": "Record response model and system_fingerprint for each run; stop if backend identity changes."
+    },
+    {
+      "provider": "ollama",
+      "model_id": "llama3.2:3b-instruct-q4_K_M",
+      "model_version_at_protocol_lock": "Ollama official tag a80c4f17acd5",
+      "version_verification": "Record full installed digest from /api/tags before first run and confirm it remains unchanged."
+    },
+    {
+      "provider": "ollama",
+      "model_id": "qwen2.5:3b-instruct-q4_K_M",
+      "model_version_at_protocol_lock": "Ollama official tag 357c53fb659c",
+      "version_verification": "Record full installed digest from /api/tags before first run and confirm it remains unchanged."
+    }
+  ],
+  "hardware_record": {
+    "machine": "LENOVO 83NN",
+    "cpu": "Intel Core i7-14650HX, 24 logical processors",
+    "ram_bytes": 16890322944,
+    "gpu": "NVIDIA GeForce RTX 5060 Laptop GPU, 8151 MiB reported by nvidia-smi",
+    "gpu_driver": "573.24",
+    "edge_inference_provider": "ONNX Runtime CPUExecutionProvider",
+    "local_llm_host": "same machine, sequential model runs",
+    "cloud_inference_hardware": "provider-managed and not observable"
+  },
+  "provider_availability_at_protocol_lock": "DeepSeek /models authenticated and deepseek-flash available; Ollama models pending.",
+  "amendment": {
+    "prior_protocol_id": "agentpv-p2-pilot-2026-10-19-v2",
+    "changed_field": "output_token_cap",
+    "prior_value": 700,
+    "new_value": 2048,
+    "reason": "Initial live DeepSeek responses hit finish_reason=length in both first and repair outputs, leaving incomplete JSON. Seven initial records were preserved and the run was stopped before model comparison.",
+    "scope": "Budget-only prospective restart. No retrieval, case, window, EvidenceSnapshot, model tag, temperature, context, timeout, or repair-policy change.",
+    "prior_output_directory": "reports/phase2/formal_pilot_2026-10-19/cloud"
+  }
+}
